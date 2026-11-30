@@ -31,3 +31,20 @@ UI-only project. No database, no API routes, no authentication. All functional t
 - **Tailwind v4 + shadcn/ui** — Brand tokens from `~/projects/Empowr CIC/company/identity/brand-guide.md` are registered via `@theme` in `globals.css`, making them available as Tailwind utility classes. Heroes stays on plain CSS (legacy); this project establishes the new standard for all new Empowr CIC builds.
 - **Programme hub design** — The homepage is not just a landing page. It is the navigation layer for the entire EFN programme. As new tools are built, they appear here as destinations.
 - **Next.js over Vite/React** — Chosen for routing flexibility and the option to add SSR or API routes later without a rewrite, at minimal extra cost on a simple site.
+
+## Cross-Workspace Flows
+
+- **Onboarding CTA** — "Join the Network" links to `https://efn-dashboard.empowrcic.org/onboard`; any onboarding flow changes require coordination with Freelancer-Workflow project
+- **Brand tokens** — source of truth is `~/projects/Empowr CIC/company/identity/brand-guide.md`; update there first, then propagate to `src/app/globals.css`
+- **Deploy** — push to `main` → Netlify auto-deploys; no manual deploy step needed
+
+## File Placement
+
+| File type | Goes in |
+|---|---|
+| Feature specs | `planning/specs/` |
+| Architectural decision records | `planning/decisions/` |
+| Deployment and DNS scripts | `ops/scripts/` |
+| Shared CSS tokens | `src/app/globals.css` |
+| Reusable UI components | `src/components/` |
+| Page files | `src/app/` (Next.js App Router) |
