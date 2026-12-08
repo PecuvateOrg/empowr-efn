@@ -8,6 +8,9 @@ Disallow: /assignments/
 
 User-agent: GPTBot
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
 Disallow: /dashboard/
 Disallow: /onboarding/
 Disallow: /assignments/
