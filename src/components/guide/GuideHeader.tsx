@@ -8,9 +8,10 @@ export default function GuideHeader() {
         >
           ← Back to EFN
         </a>
-        <p className="text-blue text-xs font-semibold tracking-widest uppercase text-center w-full">
+        {/* The page's one h1 (ARS U5); Tailwind's reset keeps it styled as before. */}
+        <h1 className="text-blue text-xs font-semibold tracking-widest uppercase text-center w-full">
           Freelancer Guide
-        </p>
+        </h1>
       </div>
     </section>
   );

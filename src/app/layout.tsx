@@ -24,6 +24,8 @@ export const metadata: Metadata = {
     apple: { url: "/apple-touch-icon.png" },
   },
   manifest: "/site.webmanifest",
+  // "./" resolves to each page's own URL (ARS R4).
+  alternates: { canonical: "./" },
   openGraph: {
     title: "Empowr Freelancer Network",
     description:
