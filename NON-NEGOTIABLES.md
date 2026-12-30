@@ -13,6 +13,13 @@ Read before any work in this repo. Also follow `../../NON-NEGOTIABLES.md`.
 - Do not add features beyond what is specced in `planning/specs/` before build review
 - No form handling — all forms live in the dashboard
 
+## Proposing changes (all contributors, including partner agents)
+
+- Before changing anything, get the latest `main` and work on a new branch. Open a PR into `main`; never push straight to `main`.
+- When a PR changes only code, its checks have passed and Jasmine has agreed the change, the partner agent merges it without waiting for the owner. Merging puts it live. Never merge drafts or unfinished work.
+- Never ask for credentials.
+- This repository has no database route. When a change needs the database, do not add SQL; tell Jasmine it needs the owner.
+
 ## Naming Conventions
 
 | Thing | Convention |

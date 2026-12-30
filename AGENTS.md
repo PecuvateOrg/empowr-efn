@@ -5,6 +5,7 @@ Routing only. Find the task, then read its "Read first" files in order.
 | Task | Workspace | Read first |
 |---|---|---|
 | **Before any work here** | `.` | `NON-NEGOTIABLES.md` |
+| Before changing anything or opening a PR (any contributor, including partner agents) | `.` | `NON-NEGOTIABLES.md` § Proposing changes |
 | Write a DEVLOG or memory entry (this repo is public) | `../../workspace-docs/empowr-efn/` | its `DEVLOG.md` / `memory.md` |
 | **Design: look, colours, components** | `design-system/` | `design-system/MASTER.md` (then the Empowr brand kit it names) |
 | Landing page or any page build | `planning/specs/` | relevant spec in `planning/specs/` |
